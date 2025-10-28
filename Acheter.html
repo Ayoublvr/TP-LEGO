@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="bgc" id="Top">
+
+        <header>
+            <h1>LEGO Webstore</h1>
+            <hr>
+            <ul>
+                <li><a href="Acceuil.html">Acceuil</a></li>
+                <li><a href="Acheter.html">Acheter</a></li>
+            </ul>
+            <hr>
+        </header>
+
+        <section>
+
+            <h2>Acheter des LEGO</h2>
+
+            <p>Remplissez le formulaire ci-dessous pour commander des LEGO !</p>
+
+        </section>
+
+        <section>
+
+            <h3>Information personnelles</h3>
+
+            <p>Civilité:</p>
+
+            <input type="radio" id="Mr" name="gender">
+            <label for="Mr">Mr</label>
+
+            <input type="radio" id="Mme" name="gender">
+            <label for="Mme">Mme</label>
+
+            <p>Nom:</p>
+            <input type="text" placeholder="Ici votre nom">
+
+            <p>Prénom:</p>
+            <input type="text" placeholder="Ici votre prenom">
+
+            <p>Email:</p>
+            <input type="email" placeholder="Ici votre email">
+
+
+        </section>
+
+        <section>
+
+            <h3>Information de livraison</h3>
+            <p>Quantité commandée:</p>
+
+            <select name="Quantité">
+                <option value="">--Combien en voulez-vous?--</option>
+                <option value="1 boite">1 boite</option>
+                <option value="2 boites">2 boites</option>
+                <option value="3 boites">3 boites</option>
+                <option value="4 boites">4 boites</option>
+                <option value="5 boites ou plus">5 boites ou plus</option>
+
+            </select>
+
+            <p>Adresse de livraison:</p>
+
+            <textarea id="Adresse" name="Adresse de livraison" rows="5" cols="33">
+            
+            </textarea>
+
+
+
+        </section>
+
+        <section>
+
+            <input type="checkbox" id="J'ai relu ma commande et certifie que ces informations sont correctes.">
+            <label for="J'ai relu ma commande et certifie que ces informations sont correctes.">J'ai relu ma commande et
+                certifie que ces informations sont correctes.</label>
+            <br>
+            <input type="submit" value="Confirmer ma commande" />
+        </section>
+
+        <hr>
+
+        <footer>
+
+            <a href="#Top">Retour en haut de page</a>
+            <p>TP1 : Découverte de HTML et CSS</p>
+            <p>L2 Développement Web - 2018</p>
+
+        </footer>
+
+
+
+    </div>
+
+
+</body>
+
+</html>
